@@ -45,6 +45,7 @@ p { margin: 0; text-wrap: pretty; }
 .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--display); font-weight: 700; font-size: 20px; letter-spacing: -.01em; }
 .logo svg { width: 26px; height: 26px; fill: var(--accent); }
 .logo img { width: 34px; height: 34px; border-radius: 50%; }
+.lines span.sede { white-space: nowrap; }
 .lines a.sede { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--accent); white-space: nowrap; }
 .nav-links { margin-left: auto; display: flex; gap: 26px; font-size: 14px; font-weight: 500; color: var(--ink-2); }
 .nav-links a { text-decoration: none; transition: color .2s; }
@@ -77,7 +78,7 @@ p { margin: 0; text-wrap: pretty; }
 .film-index button:hover { background: var(--ink); }
 
 /* ---- productos: tira horizontal ---- */
-.strip { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; padding: 40px max(20px, calc((100% - var(--max)) / 2 + 20px)) 8px; scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, .25) transparent; }
+.strip { scroll-padding-inline: max(20px, calc((100% - var(--max)) / 2 + 20px)); display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; padding: 40px max(20px, calc((100% - var(--max)) / 2 + 20px)) 8px; scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, .25) transparent; }
 .strip figure { flex: 0 0 min(78vw, 440px); margin: 0; scroll-snap-align: start; display: grid; gap: 14px; }
 .strip img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r); }
 .strip figcaption { display: grid; gap: 4px; padding-right: 12px; }

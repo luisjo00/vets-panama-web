@@ -4,10 +4,10 @@
 /* ===== DATOS DEL NEGOCIO (edita aquí) ===== */
 const NEGOCIO = {
   nombre: 'VETS',
-  whatsapp: '50767715387',             // sede San Francisco (Linktree); las demás sedes están en el HTML
+  whatsapp: '573134308017',            // WhatsApp de Luis: propuesta sin encargo (su decisión)
   mensajes: {
-    general: 'Hola VETS, vi su página web y quiero agendar una consulta.',
-    reserva: 'Hola VETS, vi su página web y quiero reservar peluquería u hotel para mi mascota.',
+    general: 'Hola Luis, vi la propuesta de página web de VETS y quiero saber más.',
+    reserva: 'Hola Luis, vi la propuesta de página web de VETS y quiero saber más.',
   },
   mapa: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('VETS Clínica Veterinaria, Calle 74 Este, San Francisco, Ciudad de Panamá'),
   instagram: 'https://www.instagram.com/vetspanama/',
